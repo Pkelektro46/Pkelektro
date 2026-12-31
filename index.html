@@ -31,7 +31,7 @@ gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personali
   document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a');if(!a)return;var h=a.getAttribute('href')||'';if(h.indexOf('wa.me')>-1)gtag('event','conversion',{send_to:'AW-18430239681/9VaNCKebqq4dEMHHnNRE'});else if(h.indexOf('tel:')===0)gtag('event','conversion',{send_to:'AW-18430239681/ZMJmCKqbqq4dEMHHnNRE'});});
 </script>
  <meta charset="UTF-8">
-<link rel="preconnect" href="https://fonts.bunny.net"><link href="https://fonts.bunny.net/css?family=barlow:400,500,600,700|barlow-condensed:700,800,900&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.bunny.net"><link href="https://fonts.bunny.net/css?family=barlow:400,500,600,700|barlow-condensed:700,800,900|manrope:500,600,700,800&display=swap" rel="stylesheet">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96.png">
@@ -400,6 +400,49 @@ background: linear-gradient(135deg, #0a1628 0%, #1a3a5c 100%);  }
 .qc-ok { display: none; grid-column: 1 / -1; color: #5DCAA5; font-weight: 600; }
 .qc-or { color: var(--muted); margin-bottom: 1rem !important; }
 @media (max-width: 600px) { .qc-form { grid-template-columns: 1fr; } }
+
+/* === HERO + MENU 2027: doorzichtig menu, topbalk, grote foto's === */
+.topbar{position:absolute;top:0;left:0;right:0;height:36px;z-index:201;background:#0d0f0e;color:#fff;display:flex;align-items:center;justify-content:center;gap:1.4rem;font:500 .85rem 'Manrope',sans-serif}
+.topbar a{color:#fff;text-decoration:none}.topbar a:hover{color:var(--accent)}.topbar i{color:var(--accent);font-style:normal;font-size:.5rem}
+nav{top:36px;height:88px;background:transparent;border-bottom-color:transparent;transition:background .25s,height .25s}
+.logo-zwart{display:none}.nav-logo-img{height:62px}
+.nav-links>a,.nav-dropdown>a,nav .nav-tel{color:#fff;font-family:'Manrope',sans-serif}
+.nav-links>a:hover,.nav-dropdown:hover>a,nav .nav-tel:hover{color:#2fd6a0}
+nav .nav-cta{border-radius:999px;padding:.85rem 1.6rem;font-family:'Manrope',sans-serif}
+nav .nav-lang{background:rgba(255,255,255,.14);border-color:rgba(255,255,255,.3)}
+.nav-hamburger span{background:#fff}
+.mega-menu{top:112px}
+body.gescrold nav,body.menu-open nav{top:0;height:64px;background:#fff;border-bottom-color:var(--border)}
+body.gescrold .topbar,body.menu-open .topbar{display:none}
+body.gescrold .logo-wit,body.menu-open .logo-wit{display:none}
+body.gescrold .logo-zwart,body.menu-open .logo-zwart{display:block}
+body.gescrold .nav-logo-img,body.menu-open .nav-logo-img{height:54px}
+body.gescrold .nav-links>a,body.gescrold .nav-dropdown>a,body.gescrold nav .nav-tel{color:#333}
+body.gescrold .nav-links>a:hover,body.gescrold .nav-dropdown:hover>a{color:var(--accent)}
+body.gescrold nav .nav-cta,body.menu-open nav .nav-cta{padding:.6rem 1.4rem}
+body.gescrold nav .nav-lang,body.menu-open nav .nav-lang{background:var(--gray);border-color:var(--border)}
+body.gescrold .nav-hamburger span,body.menu-open .nav-hamburger span{background:var(--black)}
+body.gescrold .mega-menu{top:64px}
+body:not(.gescrold) nav .nav-tel{display:none}
+.hs-img{top:0;height:100%}
+.hero-overlay{background:linear-gradient(90deg,rgba(10,10,10,.68) 0%,rgba(10,10,10,.42) 50%,rgba(10,10,10,.12) 100%),linear-gradient(to bottom,rgba(10,10,10,.6) 0%,rgba(10,10,10,0) 24%),linear-gradient(to top,rgba(10,10,10,.88) 0%,rgba(10,10,10,0) 42%)!important}
+@media(min-width:901px){.staand .hs-img{left:auto;right:0;width:46%;-webkit-mask-image:linear-gradient(to right,transparent 0,#000 34%);mask-image:linear-gradient(to right,transparent 0,#000 34%)}.staand .hs-blur{filter:blur(38px) brightness(.55)}}
+.hero-content{max-width:1240px;padding:9.500rem 2.5rem 3rem}
+.hero-badge{display:inline-block;border:1px solid rgba(47,214,160,.55);background:rgba(10,14,12,.6);color:#d9f5ea;border-radius:999px;padding:.6rem 1.35rem;font:600 .74rem 'Manrope',sans-serif;letter-spacing:.2em;text-transform:uppercase;margin-bottom:1.500rem}
+.hero h1{font-family:'Manrope',sans-serif;font-weight:800;font-size:clamp(2.300rem,4.600vw,4rem);line-height:1.08;letter-spacing:-.03em;text-transform:none;max-width:860px;margin-bottom:1.200rem}
+.hero h1 span{display:block;color:#2fd6a0}
+.hero-slogan{font-family:'Manrope',sans-serif;font-size:1.150rem;line-height:1.55;max-width:720px;color:#f1f1ee}
+.hero-btns{margin-bottom:3.500rem}
+.hero-btns a{border-radius:999px;padding:1rem 1.900rem;font-family:'Manrope',sans-serif}
+.hero-usps{display:grid;grid-template-columns:repeat(3,1fr);gap:2rem}
+.hero-usp{display:flex;align-items:center;gap:1.100rem;color:#fff;text-decoration:none;font-family:'Manrope',sans-serif;text-shadow:0 2px 12px rgba(0,0,0,.6)}
+.hero-usp .hi{width:42px;height:42px;color:#2fd6a0;flex:none}
+.hero-usp b{display:block;font-size:1.120rem;font-weight:700;margin-bottom:.2rem}.hero-usp small{font-size:.88rem;color:rgba(255,255,255,.85)}
+.hero-usp:hover b{color:#2fd6a0}
+@media(max-width:900px){.hero-overlay{background:linear-gradient(rgba(10,10,10,.6),rgba(10,10,10,.68))!important}}
+@media(min-width:769px) and (max-width:960px){nav .nav-cta{padding:.7rem 1rem}}
+@media(max-width:768px){.topbar{gap:.8rem;font-size:.78rem}.tb-uit{display:none}nav{height:72px}.nav-logo-img{height:52px}nav .nav-cta{padding:.6rem 1rem}
+.hero-content{padding:8rem 1.250rem 6rem}.hero-badge{font-size:.6rem;letter-spacing:.08em;padding:.5rem .9rem}.hero-btns{gap:.7rem;margin-bottom:2.300rem}.hero-btns a{padding:.85rem 1.300rem;font-size:.9rem}.hero-usps{grid-template-columns:1fr;gap:1.200rem}.hero-usp .hi{width:34px;height:34px}}
 </style>
 </head>
 <body>
@@ -413,11 +456,12 @@ background: linear-gradient(135deg, #0a1628 0%, #1a3a5c 100%);  }
 
 <a href="https://wa.me/31685047832" class="wa-float" target="_blank">💬</a>
 
+<div class="topbar"><a href="tel:+31685047832">06 85 04 78 32</a><i>◆</i><span class="tb-uit">ma–za 08:00 – 18:00</span><i class="tb-uit">◆</i><a href="mailto:info@pk-elektro.nl">info@pk-elektro.nl</a></div>
 <nav>
    <button class="nav-hamburger" onclick="toggleMobileMenu()" aria-label="Menu">
     <span></span><span></span><span></span>
   </button>
-  <a href="#" class="nav-logo" aria-label="PK Elektro"><img src="pk-elektro-logo.png" alt="PK Elektro – elektricien" class="nav-logo-img" width="53" height="46"></a>
+  <a href="#" class="nav-logo" aria-label="PK Elektro"><img src="pk-elektro-logo.png" alt="PK Elektro – elektricien" class="nav-logo-img logo-zwart" width="53" height="46"><img src="pk-elektro-logo-wit.png" alt="" class="nav-logo-img logo-wit" width="53" height="46"></a>
   <div class="nav-links">
     <div class="nav-dropdown">
       <a href="#diensten">Diensten</a>
@@ -632,10 +676,11 @@ background: linear-gradient(135deg, #0a1628 0%, #1a3a5c 100%);  }
 </div>
 
 <section class="hero">
-  <div class="hero-img"><div class="hero-slide active"><div class="hs-blur" style="background-image:url(nieuwbouw-bedrijfswagen_1.jpg)"></div><img class="hs-img" style="object-position:center 90%" src="nieuwbouw-bedrijfswagen_1.jpg" alt="Bedrijfsbus van PK Elektro bij nieuwbouwwoningen"></div><div class="hero-slide"><div class="hs-blur" data-bg="IMG_1726.jpg"></div><img class="hs-img" data-src="IMG_1726.jpg" alt="Elektra leidingwerk in een nieuwbouwvloer"></div><div class="hero-slide"><div class="hs-blur" data-bg="mkamello.jpg"></div><img class="hs-img" data-src="mkamello.jpg" alt="Netjes afgewerkte meterkast"></div><div class="hero-slide"><div class="hs-blur" data-bg="laadpaal-zappi.jpg"></div><img class="hs-img" data-src="laadpaal-zappi.jpg" alt="Zappi laadpaal aan de gevel"></div><div class="hero-slide"><div class="hs-blur" data-bg="hero-zuil.jpg"></div><img class="hs-img" style="object-position:center 12%" data-src="hero-zuil.jpg" alt="Zaptec laadpaal bij nieuwbouw"></div></div>
+  <div class="hero-img"><div class="hero-slide active"><div class="hs-blur" style="background-image:url(nieuwbouw-bedrijfswagen_1.jpg)"></div><img class="hs-img" style="object-position:center 90%" src="nieuwbouw-bedrijfswagen_1.jpg" alt="Bedrijfsbus van PK Elektro bij nieuwbouwwoningen"></div><div class="hero-slide"><div class="hs-blur" data-bg="IMG_1726.jpg"></div><img class="hs-img" data-src="IMG_1726.jpg" alt="Elektra leidingwerk in een nieuwbouwvloer"></div><div class="hero-slide staand"><div class="hs-blur" data-bg="mkamello.jpg"></div><img class="hs-img" data-src="mkamello.jpg" alt="Netjes afgewerkte meterkast"></div><div class="hero-slide staand"><div class="hs-blur" data-bg="laadpaal-zappi.jpg"></div><img class="hs-img" data-src="laadpaal-zappi.jpg" alt="Zappi laadpaal aan de gevel"></div><div class="hero-slide staand"><div class="hs-blur" data-bg="hero-zuil.jpg"></div><img class="hs-img" style="object-position:center 12%" data-src="hero-zuil.jpg" alt="Zaptec laadpaal bij nieuwbouw"></div></div>
   <div class="hero-overlay"></div>
   <div class="hero-content">
-    <h1>Vakkundige<br><span>elektricien</span><small style="display:block;font-size:.5em;color:#fff;margin-top:.4rem">voor nieuwbouw &amp; renovatie</small></h1>
+    <p class="hero-badge"><strong>Gecertificeerd</strong> · Zeeland · Brabant · Zuid-Holland</p>
+    <h1>Vakkundige elektricien <span>voor nieuwbouw &amp; renovatie.</span></h1>
     <p class="hero-slogan">Van meterkast tot laadpaal — actief in Zeeland, Brabant en Zuid-Holland.</p>
     <div class="hero-btns">
       <a href="#offerte" class="btn-primary">Gratis offerte aanvragen</a>
@@ -643,10 +688,10 @@ background: linear-gradient(135deg, #0a1628 0%, #1a3a5c 100%);  }
       <a href="https://wa.me/31685047832" class="btn-whatsapp" target="_blank">💬 WhatsApp</a>
       <a href="#diensten" class="btn-ghost">Bekijk diensten</a>
     </div>
-    <div class="hero-stats">
-      <a class="hero-stat" href="tel:+31685047832" style="text-decoration:none"><div class="hero-stat-num">Afspraak of spoed</div><div class="hero-stat-label">06 85 04 78 32 · ma–za 08:00 – 18:00</div></a>
-      <div class="hero-stat"><div class="hero-stat-num">100%</div><div class="hero-stat-label">Gecertificeerd vakman</div></div>
-      <div class="hero-stat"><div class="hero-stat-num">Certificaten</div><div class="hero-stat-label">VCA · NEN 1010 · NEN 3140 · GPI</div></div>
+    <div class="hero-usps">
+      <a class="hero-usp" href="tel:+31685047832"><svg class="hi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span><b>Afspraak of spoed</b><small>06 85 04 78 32 · ma–za 08:00 – 18:00</small></span></a>
+      <a class="hero-usp" href="#certificaten"><svg class="hi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.2 8-8 9-4.800-1-8-4.500-8-9V6z"/><path d="M8.500 12l2.500 2.500 4.500-5"/></svg><span><b>Gecertificeerd vakman</b><small>VCA · NEN 1010 · NEN 3140 · GPI</small></span></a>
+      <a class="hero-usp" href="https://g.page/r/CfcQewPLruxkEBM" target="_blank" rel="noopener"><svg class="hi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.500l2.600 5.400 5.900.8-4.300 4.100 1 5.900-5.200-2.800-5.200 2.800 1-5.900L3.500 9.700l5.900-.8z"/></svg><span><b>4,9 op Google</b><small>★★★★★ · 17 reviews van klanten</small></span></a>
     </div>
   </div>
 </section>
@@ -1071,6 +1116,7 @@ if(d==='Sun'){el.textContent='Maandag vanaf 08:00';}else if(h<8){el.textContent=
 </script>
 <script>document.querySelectorAll('.qc-form').forEach(function(f){f.addEventListener('submit',function(e){e.preventDefault();fetch(f.action,{method:'POST',body:new FormData(f),headers:{'Accept':'application/json'}}).then(function(r){if(r.ok){f.reset();f.querySelector('.qc-ok').style.display='block';if(typeof gtag==='function')gtag('event','conversion',{send_to:'AW-18430239681/FYRcCK2bqq4dEMHHnNRE'});gtag('event','generate_lead',{dienst:'terugbellen'});}else alert('Er ging iets mis. Bel of WhatsApp ons gerust.');}).catch(function(){alert('Er ging iets mis. Bel of WhatsApp ons gerust.');});});});</script>
 <script>document.querySelectorAll('.pk-offerte-form').forEach(function(f){f.addEventListener('submit',function(e){e.preventDefault();var b=f.querySelector('button[type=submit]');if(b)b.disabled=true;(window.pkFotoKlaar?window.pkFotoKlaar(f):Promise.resolve()).then(function(){return fetch(f.action,{method:'POST',body:new FormData(f),headers:{'Accept':'application/json'}});}).then(function(r){if(r.ok){f.reset();f.querySelector('.pk-offerte-ok').style.display='block';f.querySelector('.pk-offerte-err').style.display='none';if(typeof gtag==='function'){gtag('event','conversion',{send_to:'AW-18430239681/FYRcCK2bqq4dEMHHnNRE'});gtag('event','generate_lead',{dienst:'offerte'});}}else{throw 0}}).catch(function(){f.querySelector('.pk-offerte-err').style.display='block';}).finally(function(){if(b)b.disabled=false;});});});</script>
+<script>(function(){function f(){document.body.classList.toggle("gescrold",window.scrollY>40);}f();window.addEventListener("scroll",f,{passive:true});})();</script>
 <script src="pk-upload.js"></script>
 </body>
 </html>
