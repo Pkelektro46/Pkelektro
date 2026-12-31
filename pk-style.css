@@ -206,3 +206,64 @@ footer { background: var(--black); color: #fff; padding: 3rem 2.5rem 2rem; }
 .post-card span { font-size: 0.8rem; color: var(--muted); }
 .post-card h3 { font-family: var(--head); text-transform: uppercase; font-size: 1.3rem; margin: 0.3rem 0 0.5rem; line-height: 1.1; }
 .post-card p { color: var(--muted); font-size: 0.92rem; line-height: 1.6; }
+
+/* === DONKERE STIJL (gelijk aan homepage) === */
+:root{--d1:#0d1110;--d2:#131917;--k:#1a2220;--g:#2fd6a0;--black:#f3f6f5;--gray:#131917;--border:rgba(255,255,255,.1);--muted:#aebab5;--accent-ink:#2fd6a0;--accent-soft:rgba(47,214,160,.1);--head:'Manrope',system-ui,sans-serif;--body:'Manrope',system-ui,sans-serif}
+body{background:var(--d1)}
+.topbar{position:absolute;top:0;left:0;right:0;height:36px;z-index:201;background:#0d0f0e;color:#fff;display:flex;align-items:center;justify-content:center;gap:1.4rem;font-weight:500;font-size:.85rem}
+.topbar a{color:#fff;text-decoration:none}.topbar a:hover{color:var(--g)}.topbar i{color:var(--accent);font-style:normal;font-size:.5rem}
+nav{top:36px;height:88px;background:transparent;border-bottom-color:transparent;transition:background .25s,height .25s}
+.nav-logo-img{height:62px}
+.nav-links>a,.nav-dropdown>a,.nav-tel{color:#fff}.nav-links>a:hover,.nav-dropdown:hover>a,.nav-tel:hover{color:var(--g)}
+.nav-links>a,.nav-dropdown>a,.nav-cta{white-space:nowrap}
+.nav-right{gap:.9rem}.nav-tel{margin-right:0}body:not(.gescrold) .nav-tel{display:none}
+.nav-cta{border-radius:999px;padding:.85rem 1.6rem}
+.nav-lang{display:flex;align-items:center;justify-content:center;width:38px;height:38px;border-radius:50%;border:1px solid rgba(255,255,255,.3);background:rgba(255,255,255,.14);flex:none}.nav-lang:hover{border-color:var(--g)}.nav-lang svg{width:20px;height:auto;display:block;border-radius:2px}
+.nav-hamburger span{background:#fff}
+.mega-menu{top:112px;background:var(--d2);border-radius:18px}.mega-col a{color:#e6ebe9}
+body.gescrold nav,body.menu-open nav{top:0;height:64px;background:rgba(13,17,16,.96);border-bottom-color:var(--border)}
+body.gescrold .topbar,body.menu-open .topbar{display:none}body.gescrold .nav-logo-img,body.menu-open .nav-logo-img{height:54px}
+body.gescrold .nav-cta,body.menu-open .nav-cta{padding:.6rem 1.4rem}body.gescrold .mega-menu{top:64px}
+.m-menu{background:var(--d1)}.m-sub{background:var(--d2)}
+.page-hero{background:var(--d1);padding:12rem 2.5rem 5rem;min-height:600px;display:flex;align-items:center}
+.page-hero .hero-content{width:100%;max-width:1180px}
+.page-hero-bg{opacity:1}
+.page-hero-blur{position:absolute;inset:-50px;background-size:cover;background-position:center;filter:blur(38px) brightness(.5)}
+.page-hero::after{background:linear-gradient(90deg,rgba(10,10,10,.74) 0%,rgba(10,10,10,.5) 50%,rgba(10,10,10,.15) 100%),linear-gradient(to bottom,rgba(10,10,10,.6) 0%,rgba(10,10,10,0) 28%),linear-gradient(to top,rgba(13,17,16,.9) 0%,rgba(13,17,16,0) 40%)}
+@media(min-width:901px){.page-hero-bg.staand{left:auto;width:46%;-webkit-mask-image:linear-gradient(to right,transparent 0,#000 34%);mask-image:linear-gradient(to right,transparent 0,#000 34%)}}
+.page-hero h1,.hero-content h1{font-weight:800;text-transform:none;letter-spacing:-.03em;line-height:1.08;font-size:clamp(2.2rem,4.4vw,3.8rem);color:#fff;text-shadow:0 2px 12px rgba(0,0,0,.5)}
+.hero-content h1 span{color:var(--g)}.post-title{letter-spacing:-.025em}
+.crumbs,.crumbs a,.hero-slogan,.trust{color:#eef2f0}.crumbs a:hover{color:var(--g)}.trust b{color:var(--g)}
+.btn-primary,.btn-whatsapp,.btn-ghost,.btn-dark{border-radius:999px;padding:1rem 1.8rem}
+.btn-dark{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.35)}.btn-dark:hover{background:transparent;border-color:#fff}
+section{padding:5.5rem 2.5rem}.wrap{max-width:1180px}
+body>section:nth-of-type(odd),section.alt,section.dark{background:var(--d1);border:0}body>section:nth-of-type(even){background:var(--d2)}
+.eyebrow,.section-tag{display:table;border:1px solid rgba(47,214,160,.45);background:rgba(47,214,160,.07);color:#c9f3e4;border-radius:999px;padding:.5rem 1.2rem;font-weight:600;font-size:.7rem;letter-spacing:.2em;margin-bottom:1.2rem}
+h2,section.dark h2{font-weight:800;text-transform:none;letter-spacing:-.025em;line-height:1.15;color:#fff}
+h3{color:#fff}.regio h3,.dienst-card h3,.stap h3,.post-card h3{text-transform:none;font-weight:700;font-size:1.12rem;line-height:1.35}
+.photo-grid img,.post img,.pk-spot,.pk-spot video{border-radius:20px}.photo-grid{gap:.9rem}
+ul.check li::before{border-radius:50%}
+.note{border-left:0;border:1px solid rgba(47,214,160,.35);border-radius:16px;color:#e8f4ef}
+.prijs-kaart{max-width:620px;margin:0 auto;background:var(--k);border:1px solid var(--border);border-radius:24px;padding:2.2rem 2rem}.prijs-kaart strong{color:var(--g)}
+.stappen{background:none;border:0;gap:1.25rem}.stap{background:var(--k);border:1px solid var(--border);border-radius:20px;padding:2rem 1.6rem}
+.stap .stap-num{color:var(--g);font-size:2.2rem;font-weight:800}.stap p{color:var(--muted)}
+details.faq{background:var(--k);border:1px solid var(--border);border-radius:16px;margin-bottom:.7rem;padding-left:1.3rem;padding-right:1.3rem}
+.regio,.dienst-card{background:var(--k);border-radius:20px;padding:1.7rem}
+.chips a,.omgeving-list a,.omgeving-list span{color:#e6ebe9;background:rgba(255,255,255,.05)}.chips a:hover,.omgeving-list a:hover{color:#fff}
+.niet-gevonden,.post-cta{background:var(--k);border:1px solid var(--border);border-radius:20px}.niet-gevonden strong,.post-cta strong{text-transform:none;font-size:1.2rem}.niet-gevonden span,.post-cta span{color:var(--muted)}
+.form-box{background:var(--k);border:1px solid var(--border);border-radius:24px;padding:2rem}
+.form-box label{color:#dfe7e4;text-transform:none;letter-spacing:0;font-size:.88rem}
+.form-box input,.form-box textarea{background:var(--d1);border-color:rgba(255,255,255,.16);color:#fff;border-radius:12px;color-scheme:dark}.form-box input:focus,.form-box textarea:focus{border-color:var(--g)}
+.form-box button{background:var(--accent);border-radius:999px;text-transform:none;letter-spacing:0}.form-box button:hover{background:var(--accent-dark)}
+.post-card{background:var(--k);border-radius:20px;overflow:hidden}.post p,.post li{color:#cbd5d1}
+body>section.cta-strip{background:linear-gradient(135deg,#008F60,#006b48);padding:4.5rem 2rem}.cta-strip .btn-primary,.cta-strip .btn-primary:hover{background:#fff;color:#0d1110}
+footer{background:#080b0a;border-top:1px solid var(--border);padding:4rem 2.5rem 5rem}.footer-inner,.footer-bottom{max-width:1180px}.footer-inner h4{text-transform:none;color:#fff;font-size:1rem;letter-spacing:0}.footer-inner a,.footer-inner p{color:var(--muted)}.footer-inner a:hover{color:var(--g)}.footer-bottom{color:#93a09b;border-top-color:var(--border)}
+.footer-logo img{height:60px}
+@media(max-width:1200px){.nav-links{gap:1.2rem}nav .nav-tel{display:none}}
+@media(max-width:1020px) and (min-width:901px){nav{padding:0 1.2rem}.nav-links{gap:.95rem}.nav-links>a,.nav-dropdown>a{font-size:.82rem}}
+@media(max-width:900px){nav{height:72px}.nav-logo-img{height:52px}.nav-right{gap:.5rem}.nav-lang{width:34px;height:34px}.nav-cta,body.gescrold .nav-cta,body.menu-open .nav-cta{padding:.6rem 1rem}.page-hero{padding:9rem 1.25rem 3.5rem;min-height:0}.page-hero::after{background:linear-gradient(rgba(10,10,10,.6),rgba(10,10,10,.7))}section{padding:4rem 1.25rem}.form-box{padding:1.6rem 1.25rem}}
+@media(max-width:768px){.topbar{gap:.8rem;font-size:.78rem}.tb-uit{display:none}}
+section.dark .eyebrow{color:#c9f3e4}
+.page-hero h1,.hero-content h1{hyphens:manual}
+.page-hero-bg[style*="perilex-aansluiting"],.page-hero-bg[style*="aardlekschakelaar-groepenkast"]{filter:brightness(.45)}
+.page-hero-bg[style*="bedrijfswagen"]{background-position:center 80%}
