@@ -758,7 +758,7 @@ body .pk-foto-info{color:var(--m)!important}body .pk-offerte-ok{color:#0a4a35;bo
 </div>
 
 <section class="hero">
-  <div class="hero-img"><div class="hero-slide active"><div class="hs-blur" style="background-image:url(nieuwbouw-bedrijfswagen_1.jpg)"></div><img class="hs-img" style="object-position:center 90%" src="nieuwbouw-bedrijfswagen_1.jpg" alt="PK Elektro van at newly built homes"></div><div class="hero-slide"><div class="hs-blur" data-bg="IMG_1726.jpg"></div><img class="hs-img" data-src="IMG_1726.jpg" alt="Electrical conduit in a new-build floor"></div><div class="hero-slide staand"><div class="hs-blur" data-bg="mkamello.jpg"></div><img class="hs-img" data-src="mkamello.jpg" alt="Neatly finished fuse box"></div><div class="hero-slide staand"><div class="hs-blur" data-bg="laadpaal-zappi.jpg"></div><img class="hs-img" data-src="laadpaal-zappi.jpg" alt="Zappi EV charger on an outside wall"></div><div class="hero-slide staand"><div class="hs-blur" data-bg="hero-zuil.jpg"></div><img class="hs-img" style="object-position:center 12%" data-src="hero-zuil.jpg" alt="Zaptec EV charger at a new build"></div></div>
+  <div class="hero-img"><div class="hero-slide staand active"><div class="hs-blur" style="background-image:url(spot-poster.jpg)"></div><video class="hs-img" id="heroSpot" style="object-position:center 28%" src="spot.mp4" poster="spot-poster.jpg" autoplay muted loop playsinline preload="auto" aria-hidden="true"></video></div><div class="hero-slide"><div class="hs-blur" data-bg="nieuwbouw-bedrijfswagen_1.jpg"></div><img class="hs-img" style="object-position:center 90%" data-src="nieuwbouw-bedrijfswagen_1.jpg" alt="PK Elektro van at newly built homes"></div><div class="hero-slide"><div class="hs-blur" data-bg="IMG_1726.jpg"></div><img class="hs-img" data-src="IMG_1726.jpg" alt="Electrical conduit in a new-build floor"></div><div class="hero-slide staand"><div class="hs-blur" data-bg="mkamello.jpg"></div><img class="hs-img" data-src="mkamello.jpg" alt="Neatly finished fuse box"></div><div class="hero-slide staand"><div class="hs-blur" data-bg="laadpaal-zappi.jpg"></div><img class="hs-img" data-src="laadpaal-zappi.jpg" alt="Zappi EV charger on an outside wall"></div><div class="hero-slide staand"><div class="hs-blur" data-bg="hero-zuil.jpg"></div><img class="hs-img" style="object-position:center 12%" data-src="hero-zuil.jpg" alt="Zaptec EV charger at a new build"></div></div>
   <div class="hero-overlay"></div>
   <div class="hero-content">
     <p class="hero-badge"><strong>Certified</strong> · Zeeland · Brabant · South Holland</p>
@@ -1126,12 +1126,19 @@ document.addEventListener('keydown', e => { if (e.key === 'Escape') closeDienst(
   window.addEventListener('load', function(){
     document.querySelectorAll('.hs-blur[data-bg]').forEach(function(e){ e.style.backgroundImage = 'url(' + e.dataset.bg + ')'; });
     document.querySelectorAll('.hs-img[data-src]').forEach(function(e){ e.src = e.dataset.src; });
-    if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-    setInterval(function(){
+    var spot = document.getElementById('heroSpot');
+    if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) { if (spot) spot.pause(); return; }
+    function volgende(){
       slides[i].classList.remove('active');
       i = (i + 1) % slides.length;
       slides[i].classList.add('active');
-    }, 8000);
+      if (spot) {
+        if (i === 0) { spot.currentTime = 0; var p = spot.play(); if (p) p.catch(function(){}); }
+        else setTimeout(function(){ if (i !== 0) spot.pause(); }, 1500);
+      }
+      setTimeout(volgende, i === 0 ? 12000 : 8000);
+    }
+    setTimeout(volgende, 12000);
   });
 })();
 
